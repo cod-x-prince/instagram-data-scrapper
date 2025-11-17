@@ -1,0 +1,18 @@
+# Logs
+*.log
+
+# Environment
+.env
+
+# Data files
+*.csv
+
+# OS junk
+.DS_Store
+
+# Python cache
+__pycache__/
+
+# Large files or folders
+insta_analysis/
+venv/
